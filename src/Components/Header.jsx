@@ -1,6 +1,6 @@
-import Logo from '../assets/images/logo.svg'
-import Sun from '../assets/images/icon-sun.svg'
-import Moon from '../assets/images/icon-moon.svg'
+import Logo from '../assets/logo.svg'
+import Sun from '../assets/icon-sun.svg'
+import Moon from '../assets/icon-moon.svg'  
 
 const Header = ({ isDark, toggleTheme }) => {
   return (
